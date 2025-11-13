@@ -1,0 +1,27 @@
+{
+  "bot_settings": {
+    "default_name": "PythonBot",
+    "log_level": "INFO",
+    "websocket_timeout": 10,
+    "max_reconnect_attempts": 3
+  },
+  "game_settings": {
+    "websocket_urls": [
+      "wss://snake-gruppe-2.azurewebsites.net/ws",
+      "wss://snake-gruppe-2.azurewebsites.net/websocket",
+      "wss://snake-gruppe-2.azurewebsites.net/game",
+      "wss://snake-gruppe-2.azurewebsites.net/",
+      "ws://snake-gruppe-2.azurewebsites.net/ws",
+      "ws://snake-gruppe-2.azurewebsites.net/websocket"
+    ],
+    "fallback_direction": "UP",
+    "survival_mode_threshold": 5
+  },
+  "ai_settings": {
+    "pathfinding_enabled": true,
+    "max_search_depth": 20,
+    "food_priority_weight": 3,
+    "safety_weight": 5,
+    "space_weight": 2
+  }
+}
